@@ -1,0 +1,48 @@
+.whyustitle{
+    background-color: white;
+    margin:10px 0px;
+}
+.whyustopics{
+    padding: 60px 80px;
+  text-align: center;
+}
+.whyustitle h1{
+    font-size: 65px;
+    text-align:start;
+    padding-bottom:30px;
+}
+.whyusparagraph{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    width: 100%;
+    /* text-align: center; */
+}
+.whyusparagraph p{
+    font-size: 25px;
+    width:67.5%;
+    padding: 20px;
+    text-align: start;
+}
+.whyuscontent{
+    display:flex;
+    gap:20px;
+    padding:40px 0px;
+    border-top:1px solid black;
+}
+.whyustext{
+    text-align:start;
+}
+.whyuslive{
+    font-size: 20px;
+    font-weight: 600;
+}
+.whyusmusical{
+    font-size: 18px;
+    padding-bottom: 40px;
+}
+.whyuspara{
+    font-size: 18px;
+    width: 62%;
+    line-height: 25px;
+}

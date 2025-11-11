@@ -1,0 +1,38 @@
+.aboutall{
+     padding: 30px 100px;
+}
+.aboutcontent h1{
+    font-size: 60px;
+    padding: 20px 0px;
+}
+.aboutcontent p{
+    font-size: 25px;
+  padding: 25px 0px;
+}
+.aboutsubtitile p{
+    font-size: 25px;
+    width: 80%;
+   padding: 30px 0px;
+}
+.aboutflex {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+   margin: 30px 0px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.aboutflex img{
+    width: 80%;
+    height: auto;
+}
+.aboutflextext{
+width: 60%;
+}
+.aboutfleximg{
+ width: 35%;
+}
+.aboutflextext p{
+    font-size: 20px;
+width:100%;
+}

@@ -1,0 +1,123 @@
+.backgrndd{
+     padding: 60px 90px;
+     text-align: center;
+}
+.eventcard{
+    padding: 0px 60px;
+}
+.gnadiheading{
+    font-size: 55px;
+}
+.date{
+    font-size: 20px;
+    padding: 40px 0px;
+}
+.abouts{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.abouts p{
+    font-size: 20px;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.buyTicket{
+  margin: 60px 0px;
+   font-size: 18px;
+   padding: 10px 15px;
+}
+.imageWrapper{
+  width: 100%;
+  height: auto;
+}
+.imageWrapper img{
+    width: 100%;
+  height: auto;
+}
+.timeLocation{
+    text-align: start;
+    padding: 30px;
+}
+.timeLocation h2{
+   padding: 10px 0px;
+}
+.timeLocation p{
+    padding: 5px 0px;
+    font-size: 18px;
+}
+.dollar{
+    font-size: 20px;
+}
+.tickets{
+    text-align: start;
+     padding: 10px 30px;
+}
+.tickets h2{
+    border-bottom: 1px solid rgb(150, 150, 150);
+    padding: 10px 0px;
+}
+.admission{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 0px;
+     border-bottom: 1px solid rgb(150, 150, 150);
+}
+.type p{
+    padding: 10px 0px;
+    font-size: 16px;
+}
+.general{
+    font-weight: 400;
+    font-size: 18px;
+}
+.slash{
+    font-size: 60px;
+    color: rgb(150, 150, 150);
+}
+.price p{
+    line-height: 25px;
+    font-size: 18px;
+}
+.quantitybox{
+    display:flex;
+    gap: 30px;
+   justify-content: center; 
+   align-items: center;
+}
+.dropdown{
+    width: 80%;
+    text-align: center;
+    padding: 5px;
+}
+.quantity{
+     font-size: 18px;
+}
+.summary{
+    font-size: 18px;
+    padding: 30px 0px;
+}
+.line{
+     display: flex;
+     gap: 80px;
+     line-height: 25px;
+     justify-content: end;
+}
+.totalamount{
+    display: flex;
+    padding: 20px 0px;
+    justify-content: end;
+    gap: 80px;
+}
+.checkoutwrap{
+    padding: 0px 30px;
+    display: flex;    
+  justify-content: flex-end;
+}
+.checkout{
+    padding: 10px 60px;
+   cursor: pointer;
+}

@@ -1,0 +1,94 @@
+
+.footer {
+  background-color: #faf6ef;
+  padding: 50px;
+  color: #000;
+}
+.line {
+  border: none;
+  border-top: 1px solid #3a3a3a;
+  margin-bottom: 40px;
+}
+.bottomline{
+   border-top: 1px solid #3a3a3a;
+  margin: 40px 0px;
+}
+.top {
+  text-align: left;
+}
+.banner {
+  width: 100%;
+  height: auto;
+  margin: 40px 0;
+  padding: 40px 0px;
+}
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+.column {
+  width: 40%;
+}
+.column h3{
+  padding-bottom: 20px;
+}
+.column2 {
+  font-size: 18px;
+  width: 18%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.column2 p{
+  padding: 5px;
+}
+.column3 {
+  font-size: 18px;
+  width: 30%;
+   display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.flex {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.flex input {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-bottom: 1px solid #000;
+  outline: none;
+}
+button {
+  border: 1px solid #000;
+  background-color: transparent;
+  padding: 8px ;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: #000;
+  color: #fff;
+}
+.checkbox {
+  width: 60%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+font-size: 18px;
+}
+span {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+

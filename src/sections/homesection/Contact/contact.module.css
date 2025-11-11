@@ -1,0 +1,55 @@
+.contactcontent{
+    background-color: rgb(209, 62, 9);
+    display: flex;
+     padding: 60px 90px;
+     gap: 80px;
+  height: auto;
+}
+.contactcontent h1{
+    font-size: 65px;
+}
+.contactcontent p{
+    font-size: 25px;
+    padding: 20px 0px;
+    width: 85%;
+    line-height: 30px;
+}
+.contactrightcontent{
+    padding: 10px 80px;
+}
+.name{
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    padding: 10px 0px;
+   
+}
+.name label{
+    font-size: 20px;
+}
+.contactrightcontent input{
+    box-shadow: none;
+    outline: none;
+     border: none;
+    border-bottom: 1px solid black;
+    background-color: transparent;
+   
+}
+.contactrightcontent label{
+    font-size: 20px;
+    /* padding: 25px 0px; */
+}
+.verification{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.contactbutton{
+    width: 27%;
+    padding: 15px 10px;
+}
+.Error{
+    font-size: 16px !important;
+    width: 100%;
+    
+}
